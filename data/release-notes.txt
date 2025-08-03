@@ -1,2 +1,5 @@
+03/08/2025 - 0.0.2
+- created commands close, print where, plot;
+
 01/08/2025 - 0.0.1
 - created commands open, create, print, printall, break;
